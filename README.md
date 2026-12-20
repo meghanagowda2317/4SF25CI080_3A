@@ -1,3 +1,35 @@
+## PaySim Fraud Detection Analysis
+
+### Dataset Used
+PaySim Synthetic Financial Dataset for Fraud Detection.
+
+**Dataset Source:** [Kaggle – PaySim Dataset](https://www.kaggle.com/datasets/ealaxi/paysim1)
+
+### Project Description
+This project analyzes financial transactions to identify fraudulent activities using Python.
+
+### Tools and Libraries
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+### Work Performed
+- Dataset understanding
+- Data cleaning
+- Exploratory Data Analysis (EDA)
+- Data visualization
+- Feature engineering
+- Correlation heatmap
+- Data preprocessing
+
+### Project Notebook
+PaySim_Fraud_Analysis.ipynb
+
+### Dataset Files
+The original and processed datasets are stored locally because of their large file sizes.
+
 # Medical Dataset Analysis
 
 ## Overview
